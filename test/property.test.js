@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import { ThemeRegistry } from "#themes/themeRegistry.js";
 import { JSDOM } from "jsdom";
 import { loadTheme } from "./jsdomTransformer.js";
